@@ -1,0 +1,225 @@
+/* Responsive Design */
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .pconfig-wrapper {
+        padding: var(--space-4) 0;
+    }
+
+    .pconfig-header-title {
+        font-size: 1.75rem;
+    }
+
+    .pconfig-card-identity {
+        position: relative;
+        top: 0;
+        max-height: none;
+        margin-bottom: var(--space-4);
+    }
+
+    .pconfig-card-form {
+        padding: var(--space-5);
+    }
+}
+
+/* Mobile landscape and below */
+@media (max-width: 768px) {
+    .pconfig-wrapper {
+        padding: var(--space-3) 0;
+    }
+
+    .pconfig-header-title {
+        font-size: 1.5rem;
+    }
+
+    .pconfig-header-subtitle {
+        font-size: 0.875rem;
+    }
+
+    .pconfig-card-identity,
+    .pconfig-card-form {
+        border-radius: var(--radius-lg);
+        margin-bottom: var(--space-4);
+    }
+
+    .pconfig-card-form {
+        padding: var(--space-4);
+    }
+
+    .pconfig-banner-top {
+        height: 60px;
+    }
+
+    .pconfig-avatar-img {
+        width: 80px !important;
+        height: 80px !important;
+    }
+
+    .pconfig-avatar-container {
+        margin-top: -40px;
+    }
+
+    .pconfig-section-label {
+        font-size: 1.125rem;
+        padding-left: var(--space-3);
+    }
+
+    .pconfig-divider {
+        margin: var(--space-6) 0;
+    }
+
+    .pconfig-input-glass,
+    .pconfig-select-custom {
+        font-size: 0.875rem;
+        padding: var(--space-2) var(--space-3);
+    }
+
+    .pconfig-btn-save,
+    .pconfig-btn-outline {
+        width: 100%;
+        padding: var(--space-3) var(--space-4);
+        font-size: 0.875rem;
+    }
+
+    .pconfig-multiselect-wrapper {
+        font-size: 0.875rem;
+    }
+
+    .pconfig-tag {
+        font-size: 0.75rem;
+        padding: 4px var(--space-2);
+    }
+
+    .pconfig-input-trigger {
+        padding: var(--space-2) 40px var(--space-2) var(--space-2);
+        min-height: 45px;
+    }
+
+    .pconfig-dropdown-menu {
+        max-height: 200px;
+    }
+
+    .pconfig-category-badge {
+        font-size: 0.7rem;
+        padding: 4px var(--space-2);
+    }
+}
+
+/* Mobile portrait */
+@media (max-width: 480px) {
+    .pconfig-wrapper {
+        padding: var(--space-2) 0;
+    }
+
+    .pconfig-header-title {
+        font-size: 1.25rem;
+    }
+
+    .pconfig-header-subtitle {
+        font-size: 0.8rem;
+    }
+
+    .pconfig-card-identity,
+    .pconfig-card-form {
+        border-radius: var(--radius-md);
+    }
+
+    .pconfig-card-form {
+        padding: var(--space-3);
+    }
+
+    .pconfig-banner-top {
+        height: 50px;
+    }
+
+    .pconfig-avatar-img {
+        width: 70px !important;
+        height: 70px !important;
+    }
+
+    .pconfig-avatar-container {
+        margin-top: -35px;
+    }
+
+    .pconfig-section-label {
+        font-size: 1rem;
+        padding-left: var(--space-2);
+        margin-bottom: var(--space-4);
+    }
+
+    .pconfig-divider {
+        margin: var(--space-5) 0;
+    }
+
+    .pconfig-label-helper {
+        font-size: 0.7rem;
+    }
+
+    .pconfig-input-glass,
+    .pconfig-select-custom {
+        font-size: 0.8rem;
+        padding: var(--space-2);
+    }
+
+    .pconfig-btn-save,
+    .pconfig-btn-outline {
+        padding: var(--space-2) var(--space-3);
+        font-size: 0.8rem;
+    }
+
+    .pconfig-tag {
+        font-size: 0.7rem;
+        padding: 3px var(--space-2);
+    }
+
+    .pconfig-input-trigger {
+        padding: var(--space-2) 35px var(--space-2) var(--space-2);
+        min-height: 40px;
+        gap: var(--space-1);
+    }
+
+    .pconfig-input-ghost {
+        font-size: 0.875rem;
+        min-width: 80px;
+    }
+
+    .pconfig-chevron {
+        right: 10px;
+        font-size: 0.75rem;
+    }
+
+    .pconfig-dropdown-menu {
+        max-height: 180px;
+    }
+
+    .pconfig-social-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 1rem;
+    }
+
+    .pconfig-category-badge {
+        font-size: 0.65rem;
+        padding: 3px 8px;
+    }
+}
+
+/* Extra small devices */
+@media (max-width: 360px) {
+    .pconfig-header-title {
+        font-size: 1.125rem;
+    }
+
+    .pconfig-avatar-img {
+        width: 60px !important;
+        height: 60px !important;
+    }
+
+    .pconfig-section-label {
+        font-size: 0.9rem;
+    }
+
+    .pconfig-card-form {
+        padding: var(--space-2);
+    }
+}

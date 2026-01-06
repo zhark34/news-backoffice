@@ -1,0 +1,157 @@
+/* Security Page Styles */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --pconfig-navy: #2b3e6c;
+    --pconfig-dark: #202f52;
+    --pconfig-accent: #4a90e2;
+    --pconfig-white: #ffffff;
+    --pconfig-bg-page: #f8f9fa;
+    --gray-50: #f9fafb;
+    --gray-100: #f3f4f6;
+    --gray-200: #e5e7eb;
+    --gray-300: #d1d5db;
+    --gray-400: #9ca3af;
+    --gray-500: #6b7280;
+    --gray-600: #4b5563;
+    --gray-700: #374151;
+    --gray-800: #1f2937;
+    --gray-900: #111827;
+}
+
+.security-wrapper {
+    background: var(--pconfig-bg-page);
+    font-family: 'Inter', sans-serif;
+    padding: 2rem 0;
+}
+
+.security-header-title {
+    font-weight: 700;
+    color: var(--pconfig-navy);
+    font-size: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.security-header-subtitle {
+    color: var(--gray-600);
+    font-size: 1rem;
+    margin-bottom: 2rem;
+}
+
+.security-card {
+    background: var(--pconfig-white);
+    border-radius: 1rem;
+    padding: 2rem;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    margin-bottom: 2rem;
+}
+
+.security-section-title {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--gray-800);
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.security-form-group {
+    margin-bottom: 1.5rem;
+}
+
+.security-label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--gray-700);
+    margin-bottom: 0.5rem;
+}
+
+.security-input {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid var(--gray-300);
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+    transition: all 0.2s;
+}
+
+.security-input:disabled {
+    background-color: var(--gray-100);
+    cursor: not-allowed;
+}
+
+.security-input:focus {
+    outline: none;
+    border-color: var(--pconfig-accent);
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.1);
+}
+
+.security-btn {
+    background: var(--pconfig-accent);
+    color: var(--pconfig-white);
+    border: none;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    font-size: 0.875rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.security-btn:hover {
+    background: #357abd;
+    transform: translateY(-1px);
+}
+
+.session-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+    border: 1px solid var(--gray-200);
+    border-radius: 0.75rem;
+    margin-bottom: 1rem;
+    background: var(--gray-50);
+}
+
+.session-icon {
+    width: 40px;
+    height: 40px;
+    background: #e0e7ff;
+    color: #4f46e5;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 1rem;
+}
+
+.session-info h4 {
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: var(--gray-900);
+    margin: 0;
+}
+
+.session-info p {
+    font-size: 0.75rem;
+    color: var(--gray-500);
+    margin: 0;
+}
+
+.session-badge {
+    background: #d1fae5;
+    color: #065f46;
+    font-size: 0.75rem;
+    padding: 0.25rem 0.5rem;
+    border-radius: 9999px;
+    font-weight: 500;
+}
+
+/* Dark theme specific adjustments if needed */
+.security-card-dark {
+    background: var(--pconfig-dark);
+    color: var(--pconfig-white);
+}

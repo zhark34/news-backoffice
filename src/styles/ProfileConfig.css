@@ -1,0 +1,532 @@
+/* ==========================================
+   PROFILE CONFIG - MODERN MINIMALIST
+   ========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --pconfig-navy: #2b3e6c;
+    --pconfig-dark: #202f52;
+    --pconfig-accent: #4a90e2;
+    --pconfig-white: #ffffff;
+    --pconfig-bg-page: #f8f9fa;
+    --gray-50: #f9fafb;
+    --gray-100: #f3f4f6;
+    --gray-200: #e5e7eb;
+    --gray-300: #d1d5db;
+    --gray-400: #9ca3af;
+    --gray-500: #6b7280;
+    --gray-600: #4b5563;
+    --gray-700: #374151;
+    --gray-800: #1f2937;
+    --gray-900: #111827;
+    --space-1: 0.25rem;
+    --space-2: 0.5rem;
+    --space-3: 0.75rem;
+    --space-4: 1rem;
+    --space-5: 1.5rem;
+    --space-6: 2rem;
+    --space-8: 3rem;
+    --radius-md: 0.5rem;
+    --radius-lg: 0.75rem;
+    --radius-xl: 1rem;
+    --radius-2xl: 1.5rem;
+    --radius-full: 9999px;
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+    --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-base: 200ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.pconfig-wrapper {
+    background: var(--pconfig-bg-page);
+    min-height: 100vh;
+    color: var(--gray-900);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    padding: var(--space-6) 0;
+}
+
+.pconfig-header-title {
+    font-weight: 700;
+    color: var(--pconfig-navy);
+    letter-spacing: -0.5px;
+    font-size: 2rem;
+    margin-bottom: var(--space-2);
+}
+
+.pconfig-header-subtitle {
+    color: var(--gray-600);
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.pconfig-card-identity {
+    background: var(--pconfig-navy);
+    border-radius: var(--radius-xl);
+    overflow: hidden;
+    box-shadow: var(--shadow-lg);
+    color: var(--pconfig-white);
+    position: sticky;
+    top: var(--space-6);
+    transition: all var(--transition-base);
+    max-height: calc(100vh - 3rem);
+}
+
+.pconfig-card-identity:hover {
+    box-shadow: var(--shadow-xl);
+}
+
+.pconfig-banner-top {
+    height: 80px;
+    background: linear-gradient(135deg, rgba(74, 144, 226, 0.2) 0%, rgba(32, 47, 82, 0.8) 100%);
+}
+
+.pconfig-avatar-container {
+    margin-top: -50px;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+    padding: 0 var(--space-4);
+}
+
+.pconfig-avatar-img {
+    width: 100px !important;
+    height: 100px !important;
+    object-fit: cover;
+    background-color: var(--pconfig-white);
+    border: 3px solid var(--pconfig-white);
+    padding: 2px;
+    transition: all var(--transition-base);
+    box-shadow: var(--shadow-lg);
+}
+
+.pconfig-photo-trigger {
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+}
+
+.pconfig-photo-trigger::after {
+    content: '📷';
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    width: 32px;
+    height: 32px;
+    background: var(--pconfig-accent);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    opacity: 0;
+    transition: opacity var(--transition-base);
+    box-shadow: var(--shadow-md);
+}
+
+.pconfig-photo-trigger:hover::after {
+    opacity: 1;
+}
+
+.pconfig-photo-trigger:hover .pconfig-avatar-img {
+    transform: scale(1.05);
+    border-color: var(--pconfig-accent);
+}
+
+.pconfig-camera-icon {
+    margin-top: var(--space-2);
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.6);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.pconfig-card-form {
+    background: var(--pconfig-dark);
+    border-radius: var(--radius-xl);
+    padding: var(--space-6);
+    height: 100%;
+    box-shadow: var(--shadow-lg);
+    color: var(--pconfig-white);
+    position: relative;
+    overflow: visible;
+}
+
+.pconfig-section-label {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--pconfig-white);
+    border-left: 4px solid var(--pconfig-accent);
+    padding-left: var(--space-4);
+    margin-bottom: var(--space-6);
+    line-height: 1;
+}
+
+.pconfig-divider {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    margin: var(--space-8) 0;
+}
+
+.pconfig-wrapper .pconfig-input-glass {
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.3) !important;
+    border: 2px solid rgba(255, 255, 255, 0.15) !important;
+    color: var(--pconfig-white) !important;
+    border-radius: var(--radius-lg) !important;
+    transition: all var(--transition-base);
+    padding: var(--space-3) var(--space-4);
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+}
+
+.pconfig-wrapper .pconfig-input-glass:focus {
+    background-color: rgba(0, 0, 0, 0.5) !important;
+    border-color: var(--pconfig-accent) !important;
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.2) !important;
+    outline: none;
+}
+
+.pconfig-wrapper .pconfig-input-glass::placeholder {
+    color: var(--gray-400);
+}
+
+.pconfig-wrapper .form-floating>label {
+    color: var(--gray-600) !important;
+    padding-left: var(--space-4);
+    font-weight: 500;
+    font-size: 0.875rem;
+}
+
+.pconfig-wrapper .form-floating>.form-control:focus~label,
+.pconfig-wrapper .form-floating>.form-control:not(:placeholder-shown)~label {
+    color: var(--pconfig-accent) !important;
+    font-weight: 600;
+}
+
+.pconfig-btn-outline {
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+    color: var(--pconfig-white);
+    border-radius: var(--radius-lg);
+    font-weight: 600;
+    transition: all var(--transition-base);
+    padding: var(--space-3) var(--space-5);
+    font-size: 0.875rem;
+}
+
+.pconfig-btn-outline:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: var(--pconfig-white);
+    color: var(--pconfig-white);
+}
+
+.pconfig-btn-save {
+    background: var(--pconfig-accent);
+    border: none;
+    color: var(--pconfig-white);
+    border-radius: var(--radius-lg);
+    font-weight: 600;
+    padding: var(--space-3) var(--space-5);
+    transition: all var(--transition-base);
+    box-shadow: var(--shadow-sm);
+    font-size: 0.875rem;
+}
+
+.pconfig-btn-save:hover {
+    background: #357abd;
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-md);
+}
+
+.pconfig-label-helper {
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    font-weight: 600;
+    margin-bottom: var(--space-2);
+    display: block;
+}
+
+.pconfig-multiselect-wrapper {
+    position: relative;
+    width: 100%;
+    font-family: 'Inter', sans-serif;
+}
+
+.pconfig-input-trigger {
+    background: rgba(0, 0, 0, 0.3);
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    border-radius: var(--radius-lg);
+    padding: var(--space-2) 45px var(--space-2) var(--space-3);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: var(--space-2);
+    min-height: 50px;
+    cursor: text;
+    transition: all var(--transition-base);
+}
+
+.pconfig-input-trigger.is-open,
+.pconfig-input-trigger:focus-within {
+    border-color: var(--pconfig-accent);
+    background: rgba(0, 0, 0, 0.5);
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.2);
+}
+
+.pconfig-tag {
+    background: var(--pconfig-accent);
+    color: white;
+    font-size: 0.875rem;
+    font-weight: 600;
+    padding: var(--space-1) var(--space-3);
+    border-radius: var(--radius-full);
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.pconfig-tag-remove {
+    background-color: rgba(0, 0, 0, 0.2);
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    font-size: 12px;
+}
+
+.pconfig-tag-remove:hover {
+    background-color: rgba(255, 255, 255, 0.9);
+    color: #dc3545;
+}
+
+.pconfig-input-ghost {
+    background: transparent;
+    border: none;
+    color: var(--pconfig-white);
+    flex-grow: 1;
+    min-width: 100px;
+    font-size: 1rem;
+    outline: none;
+    margin-left: var(--space-1);
+}
+
+.pconfig-input-ghost::placeholder {
+    color: var(--gray-400);
+}
+
+.pconfig-chevron {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: rgba(255, 255, 255, 0.4);
+    pointer-events: none;
+    transition: all var(--transition-base);
+    font-size: 0.875rem;
+}
+
+.pconfig-input-trigger.is-open .pconfig-chevron {
+    transform: translateY(-50%) rotate(180deg);
+    color: var(--pconfig-accent);
+}
+
+.pconfig-dropdown-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    width: 100%;
+    background-color: rgba(32, 47, 82, 0.98);
+    backdrop-filter: blur(10px);
+    border: 2px solid rgba(74, 144, 226, 0.2);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-xl);
+    z-index: 1000;
+    overflow: hidden;
+    animation: slideDown 0.2s ease-out;
+    padding: var(--space-2);
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.pconfig-native-select {
+    width: 100%;
+    background-color: transparent;
+    border: none;
+    color: rgba(255, 255, 255, 0.9);
+    font-family: 'Inter', sans-serif;
+    font-size: 1rem;
+    outline: none;
+    overflow-y: auto;
+    max-height: 250px;
+}
+
+.pconfig-native-select option {
+    padding: var(--space-3) var(--space-4);
+    border-radius: var(--radius-md);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    background-color: transparent;
+}
+
+.pconfig-native-select option:hover {
+    background-color: rgba(74, 144, 226, 0.15);
+}
+
+.pconfig-native-select option:checked {
+    background: rgba(74, 144, 226, 0.1) !important;
+    color: var(--pconfig-accent) !important;
+    font-weight: 600;
+}
+
+.pconfig-select-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.pconfig-select-custom {
+    width: 100%;
+    padding: var(--space-3) 40px var(--space-3) var(--space-4);
+    font-size: 1rem;
+    background: rgba(0, 0, 0, 0.3);
+    border: 2px solid rgba(255, 255, 255, 0.15);
+    border-radius: var(--radius-lg);
+    color: var(--pconfig-white);
+    font-family: 'Inter', sans-serif;
+    transition: all var(--transition-base);
+    cursor: pointer;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath fill='%23ffffff' d='M6 9L1 4h10z'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+}
+
+.pconfig-select-custom:focus {
+    outline: none;
+    border-color: var(--pconfig-accent);
+    background: rgba(0, 0, 0, 0.5);
+    box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.2);
+}
+
+.pconfig-select-custom:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.pconfig-select-custom option {
+    background-color: var(--pconfig-dark);
+    color: var(--pconfig-white);
+    padding: var(--space-3);
+}
+
+.pconfig-btn-icon {
+    width: 100%;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.125rem;
+}
+
+.pconfig-identity-section {
+    margin-top: var(--space-5);
+    padding: var(--space-4);
+    background: rgba(0, 0, 0, 0.1);
+    border-radius: var(--radius-lg);
+}
+
+.pconfig-identity-section-title {
+    font-size: 0.75rem;
+    font-weight: 700;
+    margin-bottom: var(--space-3);
+    color: rgba(255, 255, 255, 0.9);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    text-align: center;
+}
+
+.pconfig-category-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    justify-content: center;
+}
+
+.pconfig-category-badge {
+    display: inline-block;
+    padding: var(--space-1) var(--space-3);
+    background: var(--pconfig-accent);
+    color: white;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border-radius: var(--radius-full);
+    transition: all var(--transition-base);
+}
+
+.pconfig-category-badge:hover {
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-sm);
+}
+
+.pconfig-social-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    gap: var(--space-3);
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.pconfig-social-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+    color: white;
+    font-size: 1.125rem;
+    text-decoration: none;
+    transition: all var(--transition-base);
+}
+
+.pconfig-social-icon:hover {
+    background: var(--pconfig-accent);
+    transform: scale(1.1);
+    color: white;
+}
